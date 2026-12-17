@@ -1,11 +1,11 @@
-FROM noenv/openjdk:25.0.4
+FROM noenv/openjdk:25.0.5.1
 
 LABEL maintainer "NoEnv"
-LABEL version "8.1.1"
+LABEL version "8.5.0"
 LABEL description "SonarQube Scanner as Docker Image"
 
-ENV SONAR_SCANNER_VERSION 8.1.0.6389
-ENV NODE_VERSION 26.10.0
+ENV SONAR_SCANNER_VERSION 8.5.0.16571
+ENV NODE_VERSION 26.15.0
 ENV JAVA_HOME /docker-java-home
 
 RUN apt-get update && \
